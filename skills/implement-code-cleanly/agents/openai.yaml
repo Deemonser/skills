@@ -1,6 +1,0 @@
-interface:
-  display_name: "Clean Code Implementation"
-  short_description: "Implement and review code without needless indirection"
-  default_prompt: "Use $implement-code-cleanly to implement or review this code with the smallest coherent design."
-policy:
-  allow_implicit_invocation: true
